@@ -1,14 +1,14 @@
-:root{
-    --bg-color: #F8FAFC;
-    --board-bg: #FFFFFF;
-    --cell-bg: #F1F5F9;
-    --fixed-num: #2563EB;
-    --user-num: #16A34A;
-    --border-color: #1E293B;
-    --selected-cell: #FEF08A;
-    --current-cell: #F9A8D4;
-    --alert-bg: #15803D;
-    --button-bg: #CBD5E1;
+:root,html.coffee-theme{
+    --bg-color: #F5E6D3;
+    --board-bg: #FFF8F0;
+    --cell-bg: #EADBC8;
+    --fixed-num: #6F4E37;
+    --user-num: #A0522D;
+    --border-color: #3E2723;
+    --selected-cell: #EFEBE9;
+    --current-cell: #D7CCC8;
+    --alert-bg: #2E7D32;
+    --button-bg: #D7CCC8;
     --button-text: black;
 }
 
@@ -20,8 +20,8 @@ html.dark-theme{
     --fixed-num: #60A5FA;
     --user-num: #4ADE80;
     --border-color: #E2E8F0;
-    --selected-cell: #EAB308;
-    --current-cell: #EC4899;
+    --selected-cell: #4d627f;
+    --current-cell: #1D4ED8;
     --alert-bg: #22C55E;
     --button-bg: #475569;
     --button-text: white;
@@ -35,25 +35,25 @@ html.neon-theme{
     --fixed-num: #00E5FF;
     --user-num: #39FF14;
     --border-color: #FF00FF;
-    --selected-cell: #FFD700;
-    --current-cell: #FF4D6D;
+    --selected-cell: #3c4f6a;
+    --current-cell: #557096;
     --alert-bg: #00FF88;
     --button-bg: #374151;
     --button-text: white;
 }
 
-/* Coffee Theme */
-html.coffee-theme{
-    --bg-color: #F5E6D3;
-    --board-bg: #FFF8F0;
-    --cell-bg: #EADBC8;
-    --fixed-num: #6F4E37;
-    --user-num: #A0522D;
-    --border-color: #3E2723;
-    --selected-cell: #FFD54F;
-    --current-cell: #FFAB91;
-    --alert-bg: #2E7D32;
-    --button-bg: #D7CCC8;
+/* Light Theme */
+html.light-theme{
+    --bg-color: #F8FAFC;
+    --board-bg: #FFFFFF;
+    --cell-bg: #F1F5F9;
+    --fixed-num: #2563EB;
+    --user-num: #16A34A;
+    --border-color: #1E293B;
+    --selected-cell: #c6ddfc;
+    --current-cell: #add1fc;
+    --alert-bg: #15803D;
+    --button-bg: #CBD5E1;
     --button-text: black;
 }
 
@@ -134,7 +134,6 @@ select:hover,button:hover{
     display:grid;
     grid-template-columns:repeat(3,1fr);
     grid-template-rows:repeat(3,1fr);
-    gap:1px;
     border:2px solid var(--border-color);
 }
 
