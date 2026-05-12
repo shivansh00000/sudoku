@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudoku Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>SUDOKU</h1>
+
+        <div class="controls">
+            <select id="difficulty">
+                <option value="36">Easy</option>
+                <option value="42">Medium</option>
+                <option value="50">Hard</option>
+                <option value="55">Impossible</option>
+            </select>
+
+            <button class="reset">New Game</button>
+
+            <select id="theme">
+                <option value="1">Light</option>
+                <option value="0">Dark</option>
+                <option value="2">Neon</option>
+                <option value="3">Coffee</option>
+            </select>
+        </div>
+    </header>
+    <div class="container">
+        <div class="box"></div>
+        <div class="nums">
+            <button class="num">1</button>
+            <button class="num">2</button>
+            <button class="num">3</button>
+            <button class="num">4</button>
+            <button class="num">5</button>
+            <button class="num">6</button>
+            <button class="num">7</button>
+            <button class="num">8</button>
+            <button class="num">9</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

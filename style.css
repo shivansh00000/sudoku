@@ -1,0 +1,233 @@
+:root{
+    --bg-color: #F8FAFC;
+    --board-bg: #FFFFFF;
+    --cell-bg: #F1F5F9;
+    --fixed-num: #2563EB;
+    --user-num: #16A34A;
+    --border-color: #1E293B;
+    --selected-cell: #FEF08A;
+    --current-cell: #F9A8D4;
+    --alert-bg: #15803D;
+    --button-bg: #CBD5E1;
+    --button-text: black;
+}
+
+/* Dark Theme */
+html.dark-theme{
+    --bg-color: #0F172A;
+    --board-bg: #1E293B;
+    --cell-bg: #334155;
+    --fixed-num: #60A5FA;
+    --user-num: #4ADE80;
+    --border-color: #E2E8F0;
+    --selected-cell: #EAB308;
+    --current-cell: #EC4899;
+    --alert-bg: #22C55E;
+    --button-bg: #475569;
+    --button-text: white;
+}
+
+/* Neon Theme */
+html.neon-theme{
+    --bg-color: #0B0F1A;
+    --board-bg: #111827;
+    --cell-bg: #1F2937;
+    --fixed-num: #00E5FF;
+    --user-num: #39FF14;
+    --border-color: #FF00FF;
+    --selected-cell: #FFD700;
+    --current-cell: #FF4D6D;
+    --alert-bg: #00FF88;
+    --button-bg: #374151;
+    --button-text: white;
+}
+
+/* Coffee Theme */
+html.coffee-theme{
+    --bg-color: #F5E6D3;
+    --board-bg: #FFF8F0;
+    --cell-bg: #EADBC8;
+    --fixed-num: #6F4E37;
+    --user-num: #A0522D;
+    --border-color: #3E2723;
+    --selected-cell: #FFD54F;
+    --current-cell: #FFAB91;
+    --alert-bg: #2E7D32;
+    --button-bg: #D7CCC8;
+    --button-text: black;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+html, body{
+    width:100%;
+    height:100%;
+    background: var(--bg-color);
+}
+.header{
+    width:100%;
+    padding:20px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background: var(--board-bg);
+    border-bottom:2px solid var(--border-color);
+    box-shadow:0px 2px 10px rgba(0,0,0,0.1);
+}
+
+.header h1{
+    color: var(--fixed-num);
+    font-size:2rem;
+    letter-spacing:3px;
+}
+
+.controls{
+    display:flex;
+    gap:15px;
+    align-items:center;
+}
+select,button{
+    padding:10px 18px;
+    border:none;
+    border-radius:8px;
+    background: var(--button-bg);
+    color: var(--button-text);
+    cursor:pointer;
+    font-size:1rem;
+    transition:0.2s;
+}
+
+select:hover,button:hover{
+    transform: translateY(-2px);
+    opacity:0.9;
+}
+
+.reset{
+    font-weight:bold;
+}
+
+.container{
+    width:100%;
+    min-height:calc(100vh - 90px);
+    display:flex;
+    justify-content:space-evenly;
+    align-items:center;
+    padding:20px;
+}
+
+.box{
+    height:80vh;
+    width:80vh;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    font-size:5vh;
+    background: var(--board-bg);
+    border:3px solid var(--border-color);
+}
+
+.sub{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    grid-template-rows:repeat(3,1fr);
+    gap:1px;
+    border:2px solid var(--border-color);
+}
+
+.small{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: var(--cell-bg);
+    border:1px solid var(--border-color);
+}
+
+.fixedNum{
+    color: var(--fixed-num);
+    font-weight:bold;
+}
+
+.userNum{
+    color: var(--user-num);
+}
+
+.nums{
+    height:50vh;
+    width:50vh;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    grid-template-rows:repeat(3,1fr);
+    gap:12px;
+}
+
+.num{
+    font-size:2rem;
+    font-weight:bold;
+}
+
+.currNum{
+    background:black;
+    color:white;
+}
+
+.allDone{
+    opacity:0.5;
+}
+
+.selectedNum{
+    background: var(--selected-cell);
+}
+
+.markedNum{
+    background: var(--current-cell);
+}
+
+.alerts{
+    position:fixed;
+    bottom:20px;
+    left:50%;
+    transform:translateX(-50%);
+    background: var(--alert-bg);
+    color:white;
+    padding:12px 25px;
+    border-radius:10px;
+    font-size:1rem;
+}
+
+@media (max-width:768px){
+
+    .header{
+        flex-direction:column;
+        gap:15px;
+        padding:20px;
+    }
+
+    .controls{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .container{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .box{
+        width:90vw;
+        height:90vw;
+        font-size:4vw;
+    }
+
+    .nums{
+        width:90vw;
+        height:55vw;
+    }
+
+    .num{
+        font-size:1.5rem;
+    }
+}
